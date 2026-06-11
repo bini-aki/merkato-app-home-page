@@ -17,7 +17,7 @@ export default function Projects() {
     </div>
   </a>
 <a
-            href="https://github.com/Bini-aki/ecommerce-app"
+            href="https://github.com/bini-aki/Simple-E-Comers-App"
             target="_blank"
             rel="noopener noreferrer"
  >
@@ -29,7 +29,7 @@ export default function Projects() {
             </div>
           </a>
   <a
-    href="https://github.com/Bini-aki/calculator-app"
+    href="https://github.com/Bini-aki/calculater-by-react"
     target="_blank"
     rel="noopener noreferrer"
   >
@@ -40,7 +40,8 @@ export default function Projects() {
   </a>
 
   <a
-    href="https://github.com/Bini-aki/digital-clock"
+    href="https://github.com/Bini-aki/first-clock
+"
     target="_blank"
     rel="noopener noreferrer"
   >
