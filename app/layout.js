@@ -1,7 +1,8 @@
 import "./globals.css";
+
 export const metadata = {
-  title: "Biniam Portfolio",
-  description: "Personal Portfolio Website",
+  title: "Merkato Store",
+  description: "Modern E-Commerce Platform",
 };
 
 export default function RootLayout({ children }) {

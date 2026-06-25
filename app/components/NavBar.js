@@ -1,18 +1,14 @@
-import Link from 'next/link';
+export default function Navbar() {
+  return (
+    <nav className="navbar">
+      <h2 className="logo">Merkato Store</h2>
 
-export default function NavBar() {
-    return (
-        <nav className="navbar">
-            <Link href="#home" className="logo">
-                Biniam
-            </Link>
-            <ul>
-                <li><Link href="#home">Home</Link></li>
-                <li><Link href="#about">About</Link></li>
-                <li><Link href="#skills">Skills</Link></li>
-                <li><Link href="#projects">Projects</Link></li>
-                <li><Link href="#contact">Contact</Link></li>
-            </ul>
-        </nav>
-    );
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  );
 }

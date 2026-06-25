@@ -2,25 +2,27 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section id="home" className="hero">
+    <section className="hero">
 
-      <Image
-        src="/bini.jpg"
-        width={220}
-        height={220}
-        alt="Profile"
-        className="profile"
-      />
+      <div className="hero-content">
+        <h1>Welcome To Merkato Store</h1>
 
-      <h1>Hi, I'm Biniam Aklilu</h1>
+        <p>
+          Shop Electronics, Fashion,
+          Beauty and More.
+        </p>
 
-      <p>
-        Front-End Developer | React Developer | Next.js Developer
-      </p>
+        <button>Shop Now</button>
+      </div>
 
-      <a href="#projects">
-        <button>View My Work</button>
-      </a>
+      <div className="hero-image">
+        <Image
+          src="/hero.png"
+          width={500}
+          height={400}
+          alt="Hero"
+        />
+      </div>
 
     </section>
   );
